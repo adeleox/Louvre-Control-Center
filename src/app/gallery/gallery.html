@@ -1,0 +1,10 @@
+<h2>Art Gallery</h2>
+<div class="gallery">
+	<div *ngFor="let art of artworks" class="art">
+		<div class="art-image">
+			<img [src]="art.image" alt="{{ art.name }}">
+		</div>
+		<p>{{ art.name }} - <span [class.stolen]="art.stolen">{{ art.stolen ? 'Stolen' : 'Safe' }}</span></p>
+		<button (click)="toggleSteal(art)">{{ art.stolen ? 'Return it 🖼️' : 'Steal it 🎨' }}</button>
+	</div>
+</div>

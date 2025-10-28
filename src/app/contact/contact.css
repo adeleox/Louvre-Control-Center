@@ -1,0 +1,4 @@
+.sent{ margin-top:12px; padding:8px; background:#e8f5e9; border:1px solid #c8e6c9 }
+label{ display:block; margin-top:8px }
+input, textarea, select{ width:100%; padding:6px; box-sizing:border-box }
+button{ margin-top:8px }
