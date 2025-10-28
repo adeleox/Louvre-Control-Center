@@ -11,36 +11,48 @@ h1{ font-size:1.6rem }
 .home-hero .hero-inner{
 	max-width:900px;
 	text-align:center;
-	background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-	padding:32px;
-	border-radius:12px;
-	border:1px solid rgba(255,255,255,0.04);
-	box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+.home-hero{
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:48px 16px;
+	background: linear-gradient(135deg, #ffe0ec 0%, #b5ead7 100%);
+	border-radius: 18px;
+	box-shadow: 0 2px 16px #b5ead766;
 }
-.home-hero h1{ font-size:2rem; margin:0 0 8px }
-.home-hero .lead{ margin:0 0 20px; opacity:0.9 }
 
 .route-buttons{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap }
 .route-btn{
 	display:inline-block;
-	padding:12px 18px;
-	border-radius:10px;
+	padding:22px 38px;
+	border-radius:28px;
 	text-decoration:none;
-	color:var(--btn-text, #fff);
-	background:linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-	border:1px solid rgba(255,255,255,0.06);
-	transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
-	font-weight:600;
+	color:#222;
+	font-weight:800;
+	font-size:1.25rem;
+	letter-spacing:0.5px;
+	border:none;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+	background: linear-gradient(120deg, #ffe0ec 0%, #b5ead7 100%);
+	transition: background 0.18s, color 0.18s, box-shadow 0.18s, transform 0.13s;
 }
-.route-btn:hover{ transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,0.6) }
-.route-btn:active{ transform: translateY(-1px) }
-.btn-primary{
-	background: linear-gradient(90deg, #ffdd57, #ffb347);
-	color:#000;
-	border: none;
-	box-shadow: 0 8px 24px rgba(255, 189, 67, 0.18), inset 0 -2px 6px rgba(0,0,0,0.08);
+.route-btn:nth-child(2){
+	background: linear-gradient(120deg, #b5ead7 0%, #c7ceea 100%);
 }
-.btn-primary:hover{ box-shadow: 0 16px 40px rgba(255, 189, 67, 0.22) }
+.route-btn:nth-child(3){
+	background: linear-gradient(120deg, #c7ceea 0%, #ffdac1 100%);
+}
+.route-btn:hover{
+	color:#fff;
+	background: linear-gradient(120deg, #fcb6c9 0%, #70c1b3 100%);
+	box-shadow: 0 8px 32px #b5ead7cc;
+	transform: translateY(-3px) scale(1.04);
+}
+.route-btn:active{
+	background: linear-gradient(120deg, #b5ead7 0%, #fcb6c9 100%);
+	color:#fff;
+	transform: scale(0.98);
+}
 
 @media (max-width:600px){
 	.route-btn{ padding:10px 14px; font-size:0.95rem }

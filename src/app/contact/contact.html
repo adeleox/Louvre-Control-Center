@@ -1,19 +1,20 @@
-<h2>Contact the Heist Team</h2>
-<form (ngSubmit)="sendMessage()">
-	<label>Agent Codename:</label>
-	<input [(ngModel)]="agentName" name="agentName">
+<div class="contact-card">
+	<h2>Contact the Heist Team</h2>
+	<form (ngSubmit)="sendMessage()">
+		<label>Agent Codename:</label>
+		<input [(ngModel)]="agentName" name="agentName" placeholder="e.g. NightFox7">
 
-	<label>Message:</label>
-	<textarea [(ngModel)]="message" name="message"></textarea>
+		<label>Message:</label>
+		<textarea [(ngModel)]="message" name="message" rows="4" placeholder="Your secret message..."></textarea>
 
-	<label>Urgency:</label>
-	<select [(ngModel)]="urgency" name="urgency">
-		<option>Low</option>
-		<option>Medium</option>
-		<option>High</option>
-	</select>
+		<label>Urgency:</label>
+		<select [(ngModel)]="urgency" name="urgency">
+			<option>Low</option>
+			<option>Medium</option>
+			<option>High</option>
+		</select>
 
-	<button type="submit">Send Encrypted Message 🕶️</button>
-</form>
-
-<div *ngIf="sentMessage" class="sent">{{ sentMessage }}</div>
+		<button type="submit">Send Encrypted Message 🕶️</button>
+	</form>
+	<div *ngIf="sentMessage" class="sent">{{ sentMessage }}</div>
+</div>

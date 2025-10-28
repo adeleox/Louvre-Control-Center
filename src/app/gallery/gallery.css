@@ -1,9 +1,9 @@
 
 :host {
   display: block;
-  background: radial-gradient(circle at top, #1b1b1b, #000);
+  background: linear-gradient(120deg, #ffe0ec 0%, #b5ead7 100%);
   min-height: 100vh;
-  color: #fff;
+  color: #222;
   padding: 24px;
   font-family: 'Orbitron', sans-serif;
 }
@@ -18,18 +18,21 @@ h2 {
 
 .gallery {
   display: flex;
-  gap: 20px;
   flex-wrap: wrap;
+  gap: 24px;
   justify-content: center;
+  align-items: flex-start;
+  padding: 12px 0;
 }
 
 .art {
   width: 220px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: linear-gradient(120deg, #ffe0ec 0%, #b5ead7 100%);
+  border: 1px solid #ffe0ec;
   padding: 12px;
-  border-radius: 12px;
+  border-radius: 16px;
   text-align: center;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
   backdrop-filter: blur(8px);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }

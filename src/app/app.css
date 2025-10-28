@@ -1,3 +1,4 @@
+/* (הוסר רקע פסטלי כללי - חזרה למצב קודם) */
 /* Top navigation styles for Home / Gallery / Contact */
 .main-nav{
 	display:flex;
@@ -5,30 +6,32 @@
 	justify-content:center;
 	align-items:center;
 	padding:12px 16px;
-	backdrop-filter: blur(6px);
+    background: linear-gradient(90deg, #ffe0ec 0%, #b5ead7 100%);
+    border-bottom: 1.5px solid rgba(0,0,0,0.07);
+    box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+    backdrop-filter: blur(6px);
 }
+
 .main-nav a{
 	display:inline-block;
 	padding:8px 14px;
 	border-radius:10px;
 	text-decoration:none;
-	color: hsl(334, 87%, 50%);
-	background: linear-gradient(90deg, #10e0e7, rgba(255,255,255,0.02));
-	border: 1px solid #0c68d2eb;
+	color: #222;
+	background: linear-gradient(90deg, #fffde4 0%, #f7e1ff 100%);
+	border: 1px solid rgba(0,0,0,0.06);
 	transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 	font-weight:600;
 }
 .main-nav a:hover{ transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.45) }
-.main-nav a:active{ transform: translateY(-1px) }
-.main-nav a.active{
-	background: linear-gradient(90deg,#ffe57f,#ffb74d);
-	color:#111;
-	box-shadow: 0 8px 26px rgba(255,183,77,0.18);
-	border: none;
-}
+
 
 @media (max-width:520px){
-	.main-nav{ gap:8px; padding:8px }
-	.main-nav a{ padding:8px 10px; font-size:0.95rem }
+.main-nav a.active{
+	background: linear-gradient(90deg,#ffe082,#ffb74d);
+	color:#232526;
+	box-shadow: 0 8px 26px rgba(255,183,77,0.18);
+	border: 1.5px solid #ffe082;
+	font-weight:900;
 }
 

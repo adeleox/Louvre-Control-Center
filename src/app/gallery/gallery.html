@@ -1,10 +1,16 @@
 <h2>Art Gallery</h2>
+<nav class="gallery-nav">
+  <a routerLink="featured" routerLinkActive="active">Featured</a>
+  <a routerLink="all" routerLinkActive="active">All Artworks</a>
+</nav>
+<router-outlet></router-outlet>
+
 <div class="gallery">
-	<div *ngFor="let art of artworks" class="art">
-		<div class="art-image">
-			<img [src]="art.image" alt="{{ art.name }}">
-		</div>
-		<p>{{ art.name }} - <span [class.stolen]="art.stolen">{{ art.stolen ? 'Stolen' : 'Safe' }}</span></p>
-		<button (click)="toggleSteal(art)">{{ art.stolen ? 'Return it 🖼️' : 'Steal it 🎨' }}</button>
-	</div>
+  <div *ngFor="let art of artworks" class="art">
+    <div class="art-image">
+      <img [src]="art.image" alt="{{ art.name }}">
+    </div>
+    <p>{{ art.name }} - <span [class.stolen]="art.stolen">{{ art.stolen ? 'Stolen' : 'Safe' }}</span></p>
+    <button (click)="toggleSteal(art)">{{ art.stolen ? 'Return it 🖼️' : 'Steal it 🎨' }}</button>
+  </div>
 </div>
